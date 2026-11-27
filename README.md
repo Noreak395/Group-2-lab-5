@@ -13,6 +13,9 @@ The project is designed to support local SD card logging and cloud storage using
 - Buzzer
 - SD card module (planned for attendance storage)
 
+  ### Components setup
+![setup](Components.jpg)
+
 ## Software & Technologies
 
 - MicroPython
@@ -49,6 +52,8 @@ The attendance record is intended to use the following format:
 - `attendance.csv` - Sample attendance data, if included.
 - `screenshots/` - Project screenshots.
 
-## Author
+## Demo Video
 
-Computer Science Student Project
+Watch the project demonstration here:
+
+[Watch the Smart RFID Attendance System Demo on YouTube](https://youtube.com/shorts/ufpZFvNb5Aw?si=anOIJ-RPONofb-AP)
