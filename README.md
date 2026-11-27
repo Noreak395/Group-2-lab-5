@@ -33,6 +33,10 @@ The project is designed to support local SD card logging and cloud storage using
 - Designed for SD card storage.
 - Designed for cloud attendance storage using Firestore.
 
+## System Flowchart
+
+![Flowchart](Flowchart.png)
+
 ## Attendance Record Format
 
 The attendance record is intended to use the following format:
